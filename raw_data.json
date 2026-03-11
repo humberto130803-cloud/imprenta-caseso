@@ -1,0 +1,55 @@
+{
+  "google": {
+    "name": "Imprenta CASESO",
+    "category": "Oficinas de empresa",
+    "address": "2GWH+93H, Crisol, Provincia de Panamá",
+    "phone": "513-0094",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 8 a.m. a 4 p.m., Copiar el horario de atención"
+    },
+    "rating": "4.5",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Roderick Corbalán\nLocal Guide · 144 opiniones · 20 fotos",
+        "stars": "5",
+        "text": "Céntrico. Con amplios estacionamientos. Excelente atención y calidad de respuestas a las consultas realizadas. El trabajo final, lo mejor que he visto. Muy complacido. Recomendados al 101%."
+      },
+      {
+        "name": "Roderick Corbalán\nLocal Guide · 144 opiniones · 20 fotos",
+        "stars": "5",
+        "text": "Céntrico. Con amplios estacionamientos. Excelente atención y calidad de respuestas a las consultas realizadas. El trabajo final, lo mejor que he visto. Muy complacido. Recomendados al 101%."
+      },
+      {
+        "name": "Frank. B.\nLocal Guide · 162 opiniones · 125 fotos",
+        "stars": "5",
+        "text": "Excelentes! Los mejores para diseñar tarjetas de presentacion, flyers, y temas de impresion 10/10"
+      },
+      {
+        "name": "Frank. B.\nLocal Guide · 162 opiniones · 125 fotos",
+        "stars": "5",
+        "text": "Excelentes! Los mejores para diseñar tarjetas de presentacion, flyers, y temas de impresion 10/10"
+      },
+      {
+        "name": "Liz Alexia Alvarado\n4 opiniones · 2 fotos",
+        "stars": "5",
+        "text": "Me hicieron un excelente trabajo para el cumpleaños de mi sobrino y adicional unas hermosas etiquetas para mi negocio , agradecida con el servicio"
+      },
+      {
+        "name": "Liz Alexia Alvarado\n4 opiniones · 2 fotos",
+        "stars": "5",
+        "text": "Me hicieron un excelente trabajo para el cumpleaños de mi sobrino y adicional unas hermosas etiquetas para mi negocio , agradecida con el servicio"
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T14:46:58.639445"
+}
